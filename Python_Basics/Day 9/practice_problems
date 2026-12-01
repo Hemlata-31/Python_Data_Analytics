@@ -1,0 +1,17 @@
+class Student:
+    def __init__(self, fullname, marks):
+        self.fullname = fullname
+        self.marks = marks
+
+    def get_avg(self):
+        sum = 0
+        for mark in self.marks:
+            sum += mark
+        print("Hii", self.fullname, "your avg marks is:", sum/3)
+
+s1 = Student("John Doe", [85, 90, 78])
+s1.get_avg()
+
+# Manipulation 
+s1.fullname = "Jane Smith"  # Changing the name attribute of the object s1
+s1.get_avg()  # Calling the method again to see the effect of the name change

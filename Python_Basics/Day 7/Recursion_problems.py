@@ -19,3 +19,15 @@ def naturalno_sum(n):
 
 sum = naturalno_sum(5)
 print(sum)
+
+print("\nPrint Value of list recursively according to its index")
+
+
+list_colors = ["White", "Black", "Blue", "Pink", "Brown", "SKy Blue"]
+def print_list(list, idx=0):
+   if(idx == len(list)):
+      return
+   print(list[idx])
+   print_list(list, idx+1)
+
+print_list(list_colors)
